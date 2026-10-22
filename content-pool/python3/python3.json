@@ -1,0 +1,8 @@
+{
+    "id": "python3",
+    "title": "For loop printing",
+    "body": "Write Python code that prints the numbers 1, 2, 3 each on its own line using a for loop.",
+    "lesson": "Lesson 1",
+    "lessonId":"py_lesson_1",
+    "courseName": "Python Course"
+}

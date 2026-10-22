@@ -1,0 +1,8 @@
+{
+    "id": "python1",
+    "title": "Order lines to compute and print a total",
+    "body": "Reorder the lines to compute total = 3 + 4 and print total.",
+    "lesson": "Lesson 1",
+    "lessonId":"py_lesson_1",
+    "courseName": "Python Course"
+}

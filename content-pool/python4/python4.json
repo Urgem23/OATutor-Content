@@ -1,0 +1,11 @@
+{
+    "id": "python4",
+    "title": "Valid variable names",
+    "body": "Select the option that is a valid Python variable name.",
+     "variabilization": {},
+    "oer": "https://openstax.org/books/precalculus/pages/1-4-composition-of-functions",
+    "license": "https://creativecommons.org/licenses/by/4.0/ <CC BY 4.0>",
+    "lesson": "Lesson 1",
+    "lessonId":"py_lesson_1",
+    "courseName": "Python Course"
+}

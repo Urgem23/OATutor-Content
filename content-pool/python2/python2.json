@@ -1,0 +1,11 @@
+{
+    "id": "python2",
+    "title":"Data-type",
+    "body": "Data-type.",
+    "variabilization": {},
+    "oer": "https://openstax.org/details/books/elementary-algebra-2e <OpenStax: Elementary Algebra>",
+    "license": "https://creativecommons.org/licenses/by/4.0/ <CC BY 4.0>",
+    "lesson": "Lesson1",
+    "lessonId":"py_lesson_1",
+    "courseName": "Python Course"
+}

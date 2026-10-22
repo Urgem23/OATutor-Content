@@ -6,16 +6,17 @@
         "lessons": [
             {
                 "id": "py_lesson_1",
-                "name": "Python Basics: Output, Variables, Numbers, Strings",
-                "topics": "",
+                "name": "Lesson 1",
+                "topics": "Python Basics: Output, Variables, Numbers, Strings",
                 "allowRecycle": true,
                 "learningObjectives": {
                  "print_statements": 0.85,
                     "create_variables": 0.85,
                     "arithmetic_operator_precedence": 0.85,
-                    "string_basics": 0.85
-                   
-                }
+                    "string_basics": 0.85,
+                   "for_loops_basics": 0.85
+                },
+                "allowCheatSheet": true
             }
         ]
     },

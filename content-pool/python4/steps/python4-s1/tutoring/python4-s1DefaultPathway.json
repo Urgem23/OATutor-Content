@@ -13,6 +13,9 @@
             "python4-s1-h1"
         ],
         "title": "No hyphens, avoid keywords",
-        "text": "Hyphens (-) are not allowed, and keywords like class cannot be used."
+        "text": "Hyphens (-) are not allowed, and keywords like class cannot be used.",
+         "variabilization": {},
+    "oer": "https://openstax.org/books/precalculus/pages/1-4-composition-of-functions",
+    "license": "https://creativecommons.org/licenses/by/4.0/ <CC BY 4.0>"
     }
 ]

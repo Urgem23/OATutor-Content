@@ -1,18 +1,26 @@
 {
     "id": "a005bd5real1a",
     
-   "stepAnswer": [
-        "total = 3",
-        "total = total + 4",
-        "print(total)"
+ "stepAnswer": [
+        "int",
+         "float",
+         "str",
+         "bool"
     ],
-    "problemType": "DragDrop",
-    "stepTitle": "Reorder the code lines",
-    "stepBody": "Arrange the lines into a valid program that prints 7.",
-    "answerType": "DragDrop",
+    "problemType": "MultipleAnswersQuestion",
+    "stepTitle": "Which of the following are built-in Python data types?\nSelect all that apply. ",
+    "stepBody": "Operators",
+    "answerType": "multipleAnswersQuestion",
+    "variabilization": {},
     "choices": [
-        "print(total)",
-        "total = 3",
-        "total = total + 4"
-    ]
+         "int",
+         "float",
+         "string",
+         "str",
+         "bool"
+    ],
+    "answerLatex": [ "int",
+         "float",
+         "str",
+         "bool"]
 }

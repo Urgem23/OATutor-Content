@@ -2,6 +2,18 @@
         "python4-s1": [
         "string_basics"
     ],
+    "python1-s1": [
+        "arithmetic_operator_precedence",
+        "create_variables",
+        "print_statements"
+    ],
+    "python2-s1":[
+        "create_variables"
+    ],
+
+    "python3-s1": [
+        "for_loops_basics"
+    ],
 
     "ac76c6fbay1a": [
         "bayes"
