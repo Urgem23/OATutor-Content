@@ -1,6 +1,7 @@
 [
     {
         "courseName": "Python Course",
+        "courseId": "python-course",
         "courseOER": "",
         "courseLicense": "",
         "lessons": [
